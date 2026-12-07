@@ -54,6 +54,8 @@ func main() {
 
 	if db.Ping() == nil {
 		log.Println("Successful connect to Postgresql!")
+	} else {
+		log.Fatal(err)
 	}
 
 	app := &App{
